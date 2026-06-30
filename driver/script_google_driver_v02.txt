@@ -1,0 +1,541 @@
+/**
+ * ============================================================
+ *  HOÀNG PHÚC - GOOGLE APPS SCRIPT: NHÂN BẢN DỰ ÁN MẪU (v5.0)
+ * ============================================================
+ *  Cập nhật:
+ *  - Tuân thủ ISO 19650 và Hệ thống mã định danh song hành (3 hệ mã).
+ *  - Đưa Cấu hình Phường/Xã và Danh sách Nhân sự ra Sheet ẩn để Admin dễ cấu hình.
+ *  - Tên thư mục Drive (CDE) chuẩn: [NN]-[YYYY]-[MÃ DA]-[TÊN CÔNG TRÌNH].
+ *  Tác giả nguyên bản: IT BIM - Hồ Như Huỳnh
+ *  Bản nâng cấp 5.0: Hoang Phuc Assistant.
+ * ============================================================
+ */
+
+// ======================== CẤU HÌNH CỐ ĐỊNH ========================
+var CONFIG = {
+  // *** QUAN TRỌNG: ID của folder MẪU ***
+  TEMPLATE_FOLDER_ID: '1NFNNHbUcYzEojXIkK0QFQftE7j48yXru',
+
+  FOLDER_NAMES: {
+    HO_SO_DU_AN:    '1. Project_Admin',
+    DATA_ADMIN:     '1. DATA ADMIN',
+    DATA_LEADER:    '2. DATA LEADER',
+    KIEN_TRUC:      '2. KIẾN TRÚC',
+    KET_CAU:        '3. KẾT CẤU',
+    MEP:            '4. MEP',
+    DU_AN:          '5. DỰ ÁN',
+    HS_TRINH_TD:    '6. HỒ SƠ TRÌNH THẨM ĐỊNH',
+  },
+  LOG_SHEET_NAME: 'Log tạo dự án',
+  DIR_SHEET_NAME: 'Danh bạ dự án'
+};
+
+// ======================== HỆ THỐNG DATA-DRIVEN ========================
+
+function getLocationsData_() {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('[SYS] Cấu hình');
+  var map = {};
+  if (!sheet) return map;
+  
+  var data = sheet.getDataRange().getValues();
+  for (var i = 1; i < data.length; i++) {
+    var px = data[i][0];
+    var id = data[i][1];
+    if (px && id) {
+      map[px.toString().trim()] = id.toString().trim();
+    }
+  }
+  return map;
+}
+
+function getStaffData_() {
+  var staff = {
+    ADMIN: [], KIEN_TRUC: [], KET_CAU: [], MEP: [], DU_AN: [], LEADERS: []
+  };
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('[SYS] Nhân sự');
+  if (!sheet) return staff;
+  
+  var data = sheet.getDataRange().getValues();
+  for (var i = 1; i < data.length; i++) {
+    var email = data[i][0] ? data[i][0].toString().trim().toLowerCase() : '';
+    var dept = data[i][1] ? data[i][1].toString().trim() : '';
+    var isLeader = data[i][2] ? data[i][2].toString().trim().toUpperCase() : 'NO';
+    
+    if (!email) continue;
+    
+    if (dept === 'Admin') staff.ADMIN.push(email);
+    else if (dept === 'Kiến trúc') staff.KIEN_TRUC.push(email);
+    else if (dept === 'Kết cấu') staff.KET_CAU.push(email);
+    else if (dept === 'MEP') staff.MEP.push(email);
+    else if (dept === 'Dự án') staff.DU_AN.push(email);
+    
+    if (isLeader === 'YES' || isLeader === 'Y') staff.LEADERS.push(email);
+  }
+  return staff;
+}
+
+function getAllStaffUnique_() {
+  var staff = getStaffData_();
+  var all = [].concat(staff.ADMIN, staff.KIEN_TRUC, staff.KET_CAU, staff.MEP, staff.DU_AN);
+  return uniqueEmails_(all);
+}
+
+// ======================== TẠO SHEET HỆ THỐNG ========================
+
+function setupSystemSheets() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  
+  // 1. Sheet Cấu hình
+  if (!ss.getSheetByName('[SYS] Cấu hình')) {
+    var confSheet = ss.insertSheet('[SYS] Cấu hình');
+    confSheet.getRange('A1:B1').setValues([['Phường/Xã', 'Folder ID']])
+      .setBackground('#1F4E79').setFontColor('#FFFFFF').setFontWeight('bold');
+    
+    var defaultPx = [
+      ['1. Phường An Phú', '1_cpdXW-iXiGfvPwZ1QQ4ayl7ppXNr5xQ'],
+      ['2. Phường Bến Cát', '1KyLjEQZRR5DWZU5NnXaB29KtzK3dy-aI'],
+      ['3. Phường-Bình Cơ', '1bzhR6XxuLK8O3IoVDurWlMM5p8-th9m2']
+    ]; // Rút gọn mẫu
+    confSheet.getRange(2, 1, defaultPx.length, 2).setValues(defaultPx);
+    confSheet.setColumnWidth(1, 200);
+    confSheet.setColumnWidth(2, 250);
+  }
+  
+  // 2. Sheet Nhân sự
+  if (!ss.getSheetByName('[SYS] Nhân sự')) {
+    var hrSheet = ss.insertSheet('[SYS] Nhân sự');
+    hrSheet.getRange('A1:C1').setValues([['Email', 'Bộ phận', 'Là Leader? (YES/NO)']])
+      .setBackground('#1F4E79').setFontColor('#FFFFFF').setFontWeight('bold');
+      
+    // Gợi ý drop-down cho cột B
+    var rule = SpreadsheetApp.newDataValidation().requireValueInList(['Admin', 'Kiến trúc', 'Kết cấu', 'MEP', 'Dự án'], true).build();
+    hrSheet.getRange('B2:B100').setDataValidation(rule);
+    
+    var rule2 = SpreadsheetApp.newDataValidation().requireValueInList(['YES', 'NO'], true).build();
+    hrSheet.getRange('C2:C100').setDataValidation(rule2);
+    
+    var defaultStaff = [
+      ['admin@hoangphuclighting.com', 'Admin', 'NO'],
+      ['huynhhn@hoangphuclighting.com', 'Admin', 'YES'],
+      ['lynm@hoangphuclighting.com', 'Kiến trúc', 'YES'],
+      ['sonlq@hoangphuclighting.com', 'Kết cấu', 'YES']
+    ]; // Rút gọn mẫu
+    hrSheet.getRange(2, 1, defaultStaff.length, 3).setValues(defaultStaff);
+    hrSheet.setColumnWidth(1, 220);
+    hrSheet.setColumnWidth(2, 120);
+  }
+  
+  SpreadsheetApp.getUi().alert('✅ Đã thiết lập xong các Sheet Hệ thống ([SYS] Cấu hình & [SYS] Nhân sự).\\nAnh/Chị vui lòng nhập đầy đủ data vào 2 sheet này trước khi Tạo dự án.');
+}
+
+
+// ======================== HELPER ========================
+
+function uniqueEmails_(arr) {
+  var seen = {};
+  var result = [];
+  for (var i = 0; i < arr.length; i++) {
+    var email = arr[i].toLowerCase();
+    if (!seen[email]) {
+      seen[email] = true;
+      result.push(arr[i]);
+    }
+  }
+  return result;
+}
+
+function filterExclude_(arr, excludeArr) {
+  var result = [];
+  for (var i = 0; i < arr.length; i++) {
+    if (excludeArr.indexOf(arr[i]) === -1) {
+      result.push(arr[i]);
+    }
+  }
+  return result;
+}
+
+// Xóa dấu tiếng Việt & in HOA
+function removeAccentsAndUpperCase_(str) {
+  return str.normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/đ/g, 'd').replace(/Đ/g, 'D')
+            .toUpperCase()
+            .trim();
+}
+
+// ======================== DRIVE API ========================
+
+function grantPermissionSilent_(folderId, email, role) {
+  try {
+    Drive.Permissions.create(
+      { type: 'user', role: role, emailAddress: email },
+      folderId,
+      { sendNotificationEmail: false, supportsAllDrives: true }
+    );
+    return true;
+  } catch (e) {
+    var msg = e.message || '';
+    if (msg.indexOf('already') !== -1) return true;
+    Logger.log('⚠️ Lỗi gán ' + role + ' cho ' + email + ' trên ' + folderId + ': ' + msg);
+    return false;
+  }
+}
+
+function grantBatch_(folderId, emails, role) {
+  var deduped = uniqueEmails_(emails);
+  var ok = 0, err = 0;
+  for (var i = 0; i < deduped.length; i++) {
+    if (grantPermissionSilent_(folderId, deduped[i], role)) { ok++; }
+    else { err++; }
+  }
+  return { ok: ok, err: err };
+}
+
+
+// ======================== CLONE ĐỆ QUY ========================
+
+function copyFolderRecursive_(sourceFolder, destParent, newName) {
+  var folderNameToCreate = newName || sourceFolder.getName();
+  var newFolder = destParent.createFolder(folderNameToCreate);
+
+  var files = sourceFolder.getFiles();
+  while (files.hasNext()) {
+    var file = files.next();
+    if (file.getName() === '.gitkeep') continue;
+    file.makeCopy(file.getName(), newFolder);
+  }
+
+  var subFolders = sourceFolder.getFolders();
+  while (subFolders.hasNext()) {
+    copyFolderRecursive_(subFolders.next(), newFolder, null);
+  }
+  return newFolder;
+}
+
+
+// ======================== MENU & DIALOG ========================
+
+function onOpen() {
+  var ui = SpreadsheetApp.getUi();
+  var user = Session.getActiveUser().getEmail().toLowerCase();
+
+  ui.createMenu('🏗️ Hoàng Phúc')
+    .addItem('📁 Tạo dự án mới', 'showCreateProjectDialog')
+    .addSeparator()
+    .addItem('⚙️ Cài đặt Sheet Hệ thống', 'setupSystemSheets')
+    .addItem('📋 Xem log dự án đã tạo', 'goToLogSheet')
+    .addItem('👥 Xem danh sách nhân sự', 'showStaffList')
+    .addToUi();
+}
+
+function showCreateProjectDialog() {
+  var locations = getLocationsData_();
+  if (Object.keys(locations).length === 0) {
+    SpreadsheetApp.getUi().alert('❌ Chưa có data Phường/Xã. Hãy chạy "Cài đặt Sheet Hệ thống" trước.');
+    return;
+  }
+
+  var phuongXaOptions = Object.keys(locations)
+    .map(function(name) { return '<option value="' + name + '">' + name + '</option>'; })
+    .join('\\n');
+
+  var htmlString = 
+    '<style>' +
+    '*{box-sizing:border-box;margin:0;padding:0} body{font-family:"Google Sans",Arial,sans-serif;padding:20px;background:#f8f9fa}' +
+    'h2{color:#1a73e8;margin-bottom:12px;font-size:18px}' +
+    '.form-group{margin-bottom:12px}' +
+    'label{display:block;font-weight:500;color:#333;margin-bottom:4px;font-size:13px}' +
+    'input,select{width:100%;padding:8px 10px;border:1px solid #dadce0;border-radius:6px;font-size:13px}' +
+    '.row{display:flex;gap:10px} .col{flex:1}' +
+    '.preview{background:#e8f0fe;padding:10px;border-radius:6px;font-family:monospace;font-size:12px;color:#1a73e8;margin:12px 0;word-break:break-all}' +
+    '.btn-row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}' +
+    'button{padding:8px 20px;border:none;border-radius:6px;font-size:13px;font-weight:500;cursor:pointer}' +
+    '.btn-primary{background:#1a73e8;color:white}.btn-primary:hover{background:#1557b0}' +
+    '.btn-primary:disabled{background:#dadce0;cursor:not-allowed}' +
+    '.btn-cancel{background:#f1f3f4;color:#333}' +
+    '.info{background:#e3f2fd;padding:8px;border-radius:6px;font-size:11px;color:#0d47a1;margin-bottom:12px}' +
+    '</style>' +
+
+    '<h2>📁 Tạo dự án mới (v5.0)</h2>' +
+    '<div class="info">🏗️ Hệ 3 mã song hành: Mã DA, ISO 19650, Mã gốc nội bộ<br>📂 CDE Format: [NN]-[YYYY]-[MÃ DA]-[TÊN CÔNG TRÌNH]</div>' +
+
+    '<div class="form-group">' +
+    '<label>Phường / Xã *</label>' +
+    '<select id="phuongXa" onchange="updatePreview()"><option value="">-- Chọn --</option>' + phuongXaOptions + '</select></div>' +
+
+    '<div class="form-group">' +
+    '<label>Loại công trình (TYPE) *</label>' +
+    '<select id="loaiCT" onchange="updatePreview()"><option value="">-- Chọn --</option>' +
+    '<option value="SCH">Trường học (SCH)</option><option value="MED">Y tế (MED)</option><option value="GOV">Hành chính (GOV)</option><option value="OTH">Khác (OTH)</option></select></div>' +
+
+    '<div class="row">' +
+      '<div class="col form-group">' +
+        '<label>Mã DA (BIM) *</label>' +
+        '<input type="text" id="maDA" placeholder="VD: XDMTHCSTH" oninput="cleanMA(this);updatePreview()">' +
+      '</div>' +
+      '<div class="col form-group">' +
+        '<label>Năm (YYYY) *</label>' +
+        '<input type="number" id="nam" value="' + new Date().getFullYear() + '" oninput="updatePreview()">' +
+      '</div>' +
+    '</div>' +
+
+    '<div class="row">' +
+      '<div class="col form-group">' +
+        '<label>STT trong năm (NN) *</label>' +
+        '<input type="number" id="stt" placeholder="02" min="1" oninput="updatePreview()">' +
+      '</div>' +
+      '<div class="col form-group">' +
+        '<label>STT Tổng thể (Mã Gốc) *</label>' +
+        '<input type="number" id="sttTotal" placeholder="12" min="1" oninput="updatePreview()">' +
+      '</div>' +
+    '</div>' +
+
+    '<div class="form-group">' +
+    '<label>Tên công trình đầy đủ *</label>' +
+    '<input type="text" id="projectName" placeholder="Nhập tiếng Việt bình thường" oninput="updatePreview()">' +
+    '</div>' +
+
+    '<div class="form-group"><label>Tên folder CDE (Drive):</label><div class="preview" id="previewCDE">---</div></div>' +
+    '<div class="form-group"><label>Mã ISO & Mã Gốc (Lưu nội bộ):</label><div class="preview" id="previewInternal" style="background:#fff3cd;color:#856404">---</div></div>' +
+
+    '<div id="status" class="preview" style="display:none;text-align:center"></div>' +
+    '<div class="btn-row">' +
+    '<button class="btn-cancel" onclick="google.script.host.close()">Hủy</button>' +
+    '<button class="btn-primary" id="btnCreate" onclick="createProject()">🚀 Tạo dự án</button>' +
+    '</div>' +
+
+    '<script>' +
+    'function cleanMA(el){el.value=el.value.toUpperCase().replace(/[^A-Z0-9]/g,"")}' +
+    'function pad(n,len){var s=""+n;while(s.length<len)s="0"+s;return s}' +
+    
+    // Xử lý loại bỏ dấu ở client-side
+    'function removeAccents(str) {' +
+      'return str.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toUpperCase().trim();' +
+    '}' +
+
+    'function updatePreview(){' +
+      'var loai=document.getElementById("loaiCT").value;' +
+      'var maDA=document.getElementById("maDA").value.trim();' +
+      'var nam=document.getElementById("nam").value;' +
+      'var stt=document.getElementById("stt").value;' +
+      'var sttTotal=document.getElementById("sttTotal").value;' +
+      'var name=document.getElementById("projectName").value;' +
+      
+      'if(!stt||!nam||!maDA||!name){ document.getElementById("previewCDE").textContent="---"; return; }' +
+      
+      'var cdeName = pad(stt, 2) + "-" + nam + "-" + maDA + "-" + removeAccents(name);' +
+      'document.getElementById("previewCDE").textContent = cdeName;' +
+      
+      'if(loai && sttTotal) {' +
+        'var iso = "HPC-" + nam + "-" + loai + "-" + pad(stt, 3);' +
+        'var goc = "DATVTKDT" + pad(sttTotal, 2);' +
+        'document.getElementById("previewInternal").textContent = iso + " | " + goc;' +
+      '} else { document.getElementById("previewInternal").textContent = "---"; }' +
+    '}' +
+
+    'function createProject(){' +
+      'var px=document.getElementById("phuongXa").value;' +
+      'var loai=document.getElementById("loaiCT").value;' +
+      'var maDA=document.getElementById("maDA").value.trim();' +
+      'var nam=document.getElementById("nam").value;' +
+      'var stt=document.getElementById("stt").value;' +
+      'var sttTotal=document.getElementById("sttTotal").value;' +
+      'var name=document.getElementById("projectName").value.trim();' +
+      
+      'if(!px||!loai||!maDA||!name||!stt||!sttTotal){ alert("⚠️ Điền đầy đủ thông tin!"); return; }' +
+      
+      'document.getElementById("btnCreate").disabled=true;' +
+      'var s=document.getElementById("status"); s.style.display="block"; s.style.background="#fff3cd"; s.style.color="#856404"; s.textContent="⏳ Đang clone template + phân quyền...";' +
+      
+      'var payload = { px: px, loai: loai, maDA: maDA, nam: nam, stt: stt, sttTotal: sttTotal, name: name };' +
+      
+      'google.script.run' +
+      '.withSuccessHandler(function(r){ s.style.background="#d4edda"; s.style.color="#155724"; s.textContent="✅ "+r; document.getElementById("btnCreate").disabled=false; })' +
+      '.withFailureHandler(function(e){ s.style.background="#f8d7da"; s.style.color="#721c24"; s.textContent="❌ "+e.message; document.getElementById("btnCreate").disabled=false; })' +
+      '.processCreateProject(payload);' +
+    '}' +
+    '</script>';
+
+  var html = HtmlService.createHtmlOutput(htmlString).setWidth(550).setHeight(680);
+  SpreadsheetApp.getUi().showModalDialog(html, 'Hoàng Phúc - Tạo dự án v5.0');
+}
+
+
+// ======================== LOGIC CHÍNH ========================
+
+function pad_(n, len){ var s=""+n; while(s.length<len)s="0"+s; return s; }
+
+function processCreateProject(p) {
+  var startTime = new Date();
+  
+  // 1. Tạo các hệ mã
+  var nameUpper = removeAccentsAndUpperCase_(p.name);
+  var folderName = pad_(p.stt, 2) + '-' + p.nam + '-' + p.maDA + '-' + nameUpper;
+  var isoCode = 'HPC-' + p.nam + '-' + p.loai + '-' + pad_(p.stt, 3);
+  var internalCode = 'DATVTKDT' + pad_(p.sttTotal, 2);
+
+  Logger.log('========================================');
+  Logger.log('🚀 BẮT ĐẦU TẠO DỰ ÁN: ' + folderName);
+  Logger.log('========================================');
+
+  // --- Validate Cấu hình ---
+  var locations = getLocationsData_();
+  var destFolderId = locations[p.px];
+  if (!destFolderId) throw new Error('Chưa cấu hình Folder ID cho "' + p.px + '" trong [SYS] Cấu hình');
+
+  var templateFolder;
+  try { templateFolder = DriveApp.getFolderById(CONFIG.TEMPLATE_FOLDER_ID); }
+  catch (e) { throw new Error('Không mở được template mẫu! Chi tiết: ' + e.message); }
+
+  var destFolder = DriveApp.getFolderById(destFolderId);
+  var existing = destFolder.getFoldersByName(folderName);
+  if (existing.hasNext()) throw new Error('Folder "' + folderName + '" đã tồn tại trong ' + p.px);
+
+  // --- Clone từ template ---
+  var newProjectFolder = copyFolderRecursive_(templateFolder, destFolder, folderName);
+  
+  // --- Phân quyền ---
+  var staffData = getStaffData_();
+  var allStaff = getAllStaffUnique_();
+  var permLog = applyAllPermissions_(newProjectFolder, staffData, allStaff);
+
+  // --- Ghi Log & Danh bạ ---
+  var duration = ((new Date() - startTime) / 1000).toFixed(1);
+  
+  logProjectCreation_(p.px, p.maDA, isoCode, internalCode, p.name, folderName, newProjectFolder.getUrl(), permLog.totalPerms, duration);
+  updateProjectDirectory_(p.px, p.maDA, isoCode, internalCode, p.name, folderName, newProjectFolder.getUrl(), permLog.folderLinks);
+
+  return 'Tạo "' + folderName + '" thành công! (' + duration + 's, ' + permLog.totalPerms + ' quyền gán)';
+}
+
+// ======================== PHÂN QUYỀN ========================
+
+function applyAllPermissions_(projectFolder, staffData, allStaff) {
+  var totalPerms = 0, errors = 0, folderLinks = {};
+  var FN = CONFIG.FOLDER_NAMES;
+  var nonAdmin = filterExclude_(allStaff, staffData.ADMIN);
+
+  function grant(folder, emails, role) {
+    var result = grantBatch_(folder.getId(), emails, role);
+    totalPerms += result.ok; errors += result.err;
+  }
+
+  function findSub(parent, name) {
+    var iter = parent.getFoldersByName(name);
+    return iter.hasNext() ? iter.next() : null;
+  }
+
+  // Root = Viewer ALL
+  grant(projectFolder, allStaff, 'reader');
+
+  var subFolders = projectFolder.getFolders();
+  while (subFolders.hasNext()) {
+    var sub = subFolders.next();
+    var subName = sub.getName();
+
+    if (subName === FN.HO_SO_DU_AN) {
+      folderLinks['01_HO-SO-DU-AN'] = sub.getUrl();
+      grant(sub, staffData.ADMIN, 'writer');
+      var dataLeader = findSub(sub, FN.DATA_LEADER);
+      if (dataLeader) {
+        folderLinks['02_Data-Leader'] = dataLeader.getUrl();
+        grant(dataLeader, staffData.LEADERS, 'writer');
+        grant(sub, staffData.LEADERS, 'reader');
+      }
+    }
+    else if (subName === FN.KIEN_TRUC) {
+      folderLinks['02_KIEN-TRUC'] = sub.getUrl();
+      grant(sub, staffData.ADMIN, 'writer');
+      grant(sub, staffData.KIEN_TRUC, 'writer');
+      grant(sub, filterExclude_(nonAdmin, staffData.KIEN_TRUC), 'reader');
+    }
+    else if (subName === FN.KET_CAU) {
+      folderLinks['03_KET-CAU'] = sub.getUrl();
+      grant(sub, staffData.ADMIN, 'writer');
+      grant(sub, staffData.KET_CAU, 'writer');
+      grant(sub, filterExclude_(nonAdmin, staffData.KET_CAU), 'reader');
+    }
+    else if (subName === FN.MEP) {
+      folderLinks['04_MEP'] = sub.getUrl();
+      grant(sub, staffData.ADMIN, 'writer');
+      grant(sub, staffData.MEP, 'writer');
+      grant(sub, filterExclude_(nonAdmin, staffData.MEP), 'reader');
+    }
+    else if (subName === FN.DU_AN) {
+      folderLinks['05_DU-AN'] = sub.getUrl();
+      grant(sub, staffData.ADMIN, 'writer');
+      grant(sub, staffData.DU_AN, 'writer');
+      grant(sub, filterExclude_(nonAdmin, staffData.DU_AN), 'reader');
+    }
+    else if (subName === FN.HS_TRINH_TD) {
+      folderLinks['06_HS-TRINH-TD'] = sub.getUrl();
+      grant(sub, staffData.ADMIN, 'writer');
+      grant(sub, staffData.LEADERS, 'writer');
+      grant(sub, filterExclude_(nonAdmin, staffData.LEADERS), 'reader');
+    }
+  }
+
+  return { totalPerms: totalPerms, errors: errors, folderLinks: folderLinks };
+}
+
+
+// ======================== LOG & DIR ========================
+
+function logProjectCreation_(px, maDA, isoCode, internalCode, name, folderName, url, permCount, duration) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var logSheet = ss.getSheetByName(CONFIG.LOG_SHEET_NAME);
+  if (!logSheet) {
+    logSheet = ss.insertSheet(CONFIG.LOG_SHEET_NAME);
+    var headers = ['Thời gian', 'Mã DA', 'Mã ISO', 'Mã Nội Bộ', 'Tên gốc', 'Thư mục CDE', 'URL', 'Phân quyền', 'Thời gian(s)', 'Người tạo'];
+    logSheet.getRange(1, 1, 1, headers.length).setValues([headers]).setBackground('#1F4E79').setFontColor('#FFFFFF').setFontWeight('bold');
+    logSheet.setFrozenRows(1);
+  }
+  logSheet.appendRow([new Date(), maDA, isoCode, internalCode, name, folderName, url, permCount, duration, Session.getActiveUser().getEmail()]);
+}
+
+function updateProjectDirectory_(px, maDA, isoCode, internalCode, name, folderName, projectUrl, folderLinks) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var dirSheet = ss.getSheetByName(CONFIG.DIR_SHEET_NAME);
+
+  if (!dirSheet) {
+    dirSheet = ss.insertSheet(CONFIG.DIR_SHEET_NAME);
+    var headers = ['Mã DA', 'Mã ISO', 'Mã Gốc', 'Tên công trình', 'Phường/Xã', '01_Hồ sơ DA', '02_Kiến trúc', '03_Kết cấu', '04_MEP', '05_Dự án', '06_HS Trình TĐ', 'Ngày tạo'];
+    dirSheet.getRange(1, 1, 1, headers.length).setValues([headers]).setBackground('#1F4E79').setFontColor('#FFFFFF').setFontWeight('bold');
+    dirSheet.setFrozenRows(1);
+  }
+
+  var row = dirSheet.getLastRow() + 1;
+  dirSheet.getRange(row, 1).setValue(maDA);
+  dirSheet.getRange(row, 2).setValue(isoCode);
+  dirSheet.getRange(row, 3).setValue(internalCode);
+  dirSheet.getRange(row, 4).setFormula('=HYPERLINK("' + projectUrl + '";"' + name + '")');
+  dirSheet.getRange(row, 5).setValue(px);
+
+  var linkKeys = [
+    { col: 6, key: '01_HO-SO-DU-AN' }, { col: 7, key: '02_KIEN-TRUC' },
+    { col: 8, key: '03_KET-CAU' }, { col: 9, key: '04_MEP' },
+    { col: 10, key: '05_DU-AN' }, { col: 11, key: '06_HS-TRINH-TD' }
+  ];
+
+  for (var i = 0; i < linkKeys.length; i++) {
+    var url = folderLinks[linkKeys[i].key];
+    if (url) {
+      dirSheet.getRange(row, linkKeys[i].col).setFormula('=HYPERLINK("' + url + '";"📂 Mở")');
+    } else {
+      dirSheet.getRange(row, linkKeys[i].col).setValue('—');
+    }
+  }
+  dirSheet.getRange(row, 12).setValue(new Date()).setNumberFormat('dd/MM/yyyy');
+}
+
+// Utils
+function goToLogSheet() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var logSheet = ss.getSheetByName(CONFIG.LOG_SHEET_NAME);
+  if (logSheet) ss.setActiveSheet(logSheet);
+  else SpreadsheetApp.getUi().alert('Chưa có log. Tạo dự án đầu tiên để bắt đầu.');
+}
+function showStaffList() {
+  var ui = SpreadsheetApp.getUi();
+  ui.alert('Vui lòng xem trực tiếp tại Sheet "[SYS] Nhân sự" để biết chi tiết.');
+}

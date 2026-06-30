@@ -1,0 +1,49 @@
+==================================================
+KIỂM TRA TÊN THƯ MỤC - DỰ ÁN TRỪ VĂN THỐ
+==================================================
+
+[THIẾU] 22 thư mục có trong Excel nhưng KHÔNG TÌM THẤY trên ổ cứng:
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\04_templates\08_ep-template
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\04_templates\09_em-template
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04a_so-xay-dung
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04b_so-giao-duc
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04c_so-tn-moi-truong
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04d_so-kh-dau-tu
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04e_so-gtvt
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04f_so-tai-chinh
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04g_so-cong-thuong
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04h_pccc-chcn
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04i_dien-luc
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-dept-reviews\04z_khac
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\01_wip\00_origin\_audit-log
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\01_ifc\01_model-core\06_ee-model
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\01_ifc\01_model-core\07_ef-model
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\01_ifc\01_model-core\08_ep-model
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\01_ifc\01_model-core\09_em-model
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\03_asb\01_model-core\06_ee-model
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\03_asb\01_model-core\07_ef-model
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\03_asb\01_model-core\08_ep-model
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\03_published\03_asb\01_model-core\09_em-model
+
+[DƯ/SAI TÊN] 30 thư mục có trên ổ cứng nhưng KHÔNG TÌM THẤY trong Excel (Có thể bị đổi tên):
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\04_templates\08_em-template
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\04_templates\09_ep-template
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04a_so-xay-dung
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04b_so-giao-duc
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04c_so-tn-moi-truong
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04d_so-kh-dau-tu
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04e_so-gtvt
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04f_so-tai-chinh
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04g_so-cong-thuong
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04h_pccc-chcn
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04i_dien-luc
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04k_so-qhkt
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\04_cross-department-reviews\04z_khac
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\06_procurement-bidding\06b_hsdt-bcnckt\e-hsdxkt
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\06_procurement-bidding\06b_hsdt-bcnckt\e-hsdxtc
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\06_procurement-bidding\06b_hsdt-bcnckt\lam-ro-thuong-thao
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\06_procurement-bidding\06d_hsdt-tkbvtc-dt\e-hsdxkt
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\06_procurement-bidding\06d_hsdt-tkbvtc-dt\e-hsdxtc
+ - \\192.168.20.20\projecthp\12-2026-thpttvt-truong thpt tru van tho-binh duong\00_project_admin\06_phap-ly-cdt\06_procurement-bidding\06d_hsdt-tkbvtc-dt\lam-ro-thuong-thao

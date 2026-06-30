@@ -1,0 +1,170 @@
+HỢP ĐỒNG MUA BÁN
+Số: 26/CSI/SSME3/06/0027
+HỢP ĐỒNG NÀY (“Hợp Đồng”) được lập và ký kết tại TP HCM, ngày … tháng … năm 2026 bởi và giữa:
+BÊN A (BÊN MUA): CÔNG TY TNHH MỘT THÀNH VIÊN HOÀNG PHÚC
+BÊN B (BÊN BÁN): CÔNG TY TNHH TỔNG CÔNG TY CÔNG NGHỆ VÀ GIẢI PHÁP CMC
+Địa chỉ
+:
+Số 782, đường Lý Thái Tổ, Phường Bình Dương, TP Hồ Chí Minh, Việt Nam
+Mã số thuế
+:
+3700820733
+Điện thoại
+:
+0274.3801480
+Fax
+:
+Người đại diện
+:
+Bà TRẦN THỊ THI
+Chức vụ
+:
+Giám Đốc
+Giấy ủy quyền (nếu có)
+:
+Sau đây gọi là “Bên A”.
+Địa chỉ
+:
+Tầng 16, CMC Tower, phố Duy Tân, Phường Cầu Giấy, Thành phố Hà Nội, Việt Nam. 
+Mã số thuế
+:
+0101925883
+Điện thoại
+:
++028 37958686
+Fax
+:
+Người đại diện
+:
+Bà NGUYỄN THỊ NGỌC QUYÊN
+Chức vụ
+:
+Phó Giám Đốc Khối SME – Khu vực Hồ Chí Minh
+Giấy ủy quyền (nếu có)
+:
+136/2026/UQ-CTS ký ngày 11/06/2026
+Sau đây gọi là “Bên B”.
+“Bên A” và “Bên B” sau đây gọi chung là “Các Bên” và gọi riêng là “Bên”
+Sau khi thảo luận, Các Bên đã nhất trí và đồng ý ký kết và thực hiện Hợp Đồng với các điều khoản và điều kiện như sau:
+ĐỐI TƯỢNG CỦA HỢP ĐỒNG
+Bên A có nhu cầu và Bên B đồng ý cung cấp cho Bên A bản quyền sử dụng phần mềm với chi tiết được nêu tại Phụ Lục 1 của Hợp Đồng này (“Phần Mềm”). Các phụ lục đính kèm và các phụ lục hình thành trong tương lai (nếu có) là phần không thể tách rời của Hợp Đồng này.
+Thời hạn quyền sử dụng phần mềm tính từ ngày kích hoạt trên hệ thống hãng và được nêu tại Phụ Lục 1.
+GIÁ TRỊ HỢP ĐỒNG VÀ PHƯƠNG THỨC THANH TOÁN
+Giá trị Hợp Đồng
+Tổng giá trị Hợp Đồng là: 22,842,000 VND  (bằng chữ: Hai mươi hai triệu tám trăm bốn mươi hai nghìn Việt Nam đồng). Chi tiết giá trị Hợp Đồng được quy định tại Phụ Lục 1 của Hợp Đồng.
+Phần Mềm thuộc đối tượng không chịu thuế GTGT. Trong trường hợp mức thuế suất thuế GTGT có sự thay đổi theo quy định của pháp luật, Các Bên đồng ý rằng tổng giá trị Hợp Đồng mặc nhiên được điều chỉnh tương ứng và Bên A sẽ chịu phần giá trị tăng thêm (nếu có).
+Phương thức thanh toán
+Tạm ứng và thanh toán:
+Tạm ứng: Bên A tạm ứng cho Bên B 30% tổng giá trị Hợp Đồng tương đương với 6,852,600 VND trong vòng 07 (bảy) ngày kể từ ngày Hợp Đồng có hiệu lực. 
+Hồ sơ tạm ứng gồm: Giấy đề nghị tạm ứng.
+Thanh toán: Bên A thanh toán cho Bên B 70% tổng giá trị Hợp Đồng (sau khi đã khấu trừ khoản tạm ứng) tương đương với 15,989,400 VND trong vòng 07 (bảy) ngày kể từ ngày bàn giao quyền sử dụng phần mềm và Bên A nhận được hồ sơ thanh toán:
+Hồ sơ thanh toán gồm:
+Giấy đề nghị thanh toán;
+Hóa đơn GTGT;
+Biên bản bàn giao và nghiệm thu quyền sử dụng phần mềm được ký và đóng dấu bởi người đại diện có thẩm quyền của Các Bên;
+Phương thức thanh toán: Bất kỳ khoản tạm ứng/ thanh toán nào theo quy định tại Hợp Đồng này sẽ được Bên A thực hiện bằng phương thức chuyển khoản vào tài khoản của Bên B theo các thông tin tài khoản dưới đây:  
+Người thụ hưởng
+: CÔNG TY TNHH TỔNG CÔNG TY CÔNG NGHỆ VÀ GIẢI PHÁP CMC
+Ngân hàng
+:  Ngân hàng TMCP Quốc tế Việt Nam-Chi Nhánh Sài Gòn
+Số tài khoản
+: 003704060075235 (VND) 
+Nếu có sự thay đổi về thông tin tài khoản thanh toán, Bên B sẽ thông báo cho Bên A bằng văn bản. Mọi chi phí liên quan đến chuyển khoản do Bên A chi trả.
+ĐIỀU KHOẢN GIAO NHẬN
+Thông tin về quyền sử dụng phần mềm, tùy thuộc vào loại phần mềm sẽ được cung cấp trực tiếp tới email của Bên A là Admin@hoangphuclighting.com trong vòng [01-02] tuần làm việc kể từ ngày ký kết Hợp Đồng này và Bên B nhận được khoản tạm ứng từ Bên A.
+TRÁCH NHIỆM CỦA CÁC BÊN
+Trách nhiệm của Bên A
+Hỗ trợ và tạo điều kiện thuận lợi cho Bên B bàn giao Phần Mềm.
+Ký kết cam kết mua hàng và/hoặc các tài liệu khác (nếu có) theo yêu cầu của Hãng để nhận quyền sử dụng Phần Mềm.
+Kiểm tra Phần Mềm về số lượng, chất lượng theo đúng thỏa thuận tại Hợp Đồng.
+Nếu có bất cứ sự thay đổi gì liên quan đến việc thực hiện Hợp Đồng thì phải thông báo kịp thời cho Bên B bằng văn bản.
+Đảm bảo cung cấp kịp thời các kế hoạch, chỉ dẫn và những thông tin liên quan khác để việc thực hiện Hợp Đồng của Bên B không bị trì hoãn hay gián đoạn. Thông báo cho người dùng của mình kế hoạch cài đặt (nếu có) để phối hợp và tạo điều kiện cho công tác tài đặt Phần Mềm được thực hiện theo kế hoạch một cách nhanh nhất và khoa học nhất. 
+Tôn trọng quyền sở hữu trí tuệ đối với Phần Mềm được cung cấp bởi Bên B theo quy định tại Hợp Đồng này và chịu hoàn toàn trách nhiệm trước pháp luật và Hãng Phần Mềm nếu có hành vi xâm phạm bản quyền phần mềm.
+Trường hợp một phần hoặc toàn bộ công việc thuộc Hợp Đồng được thực hiện tại địa điểm của Bên A, Bên A cam kết cung cấp môi trường làm việc an toàn và tuân thủ các quy định của Pháp luật cho nhân viên của Bên B.
+Thanh toán kịp thời và đúng hạn cho Bên B, cũng như thực hiện đầy đủ nghĩa vụ trách nhiệm khác được quy định trong Hợp Đồng.
+Trách nhiệm của Bên B
+Cung cấp Phần Mềm đúng theo quy định của Hợp Đồng, cũng như thực hiện đầy đủ nghĩa vụ trách nhiệm khác được quy định trong Hợp Đồng.
+Cung cấp Hóa đơn tài chính hợp lệ cho Bên A.
+Không chịu trách nhiệm về tính tương thích, phù hợp của Phần mềm với bất cứ phần mềm nào được Bên A/người dùng của Bên A có được/tải về máy/thiết bị/hệ thống của Bên A, người dùng của Bên A.
+Đảm bảo việc thực hiện hợp đồng đúng thời gian quy định tại Hợp Đồng này.
+BẢO MẬT THÔNG TIN
+Các Bên thừa nhận rằng mỗi bên đều có thể tiết lộ Thông Tin Bảo Mật cho bên kia trong suốt thời gian của Hợp Đồng này. Các Bên đồng ý bảo mật nghiêm ngặt Thông Tin Bảo Mật và không được phép sao chép hay tiết lộ bất kỳ Thông Tin Bảo Mật nào cho bất kỳ một bên thứ ba nào. Tuy nhiên, bất kể quy định trên, Bên A có quyền tiết lộ những Thông Tin Bảo Mật cho Công ty mẹ, những công ty liên quan và/hoặc liên kết của Bên A trong phạm vi cần thiết và duy nhất để nhằm mục đích thực hiện Hợp Đồng này. 
+“Thông Tin Bảo Mật” có nghĩa là bất kỳ thông tin bảo mật hoặc bí mật thương mại nào do một bên tiết lộ cho bên kia, bằng lời nói hoặc bằng văn bản, bao gồm nhưng không giới hạn các điều khoản và điều kiện của Hợp Đồng, cũng như danh sách khách hàng, kế hoạch quảng cáo và sản phẩm, công nghệ, các hệ thống, quy trình kinh doanh, và bất kỳ thông tin khác về tài chính, bán hàng, quảng cáo hoặc kinh doanh, được bên tiết lộ quy định rõ là Mật trước khi cung cấp mà không phải: (1) thông tin đã được phổ biến trong các tài liệu đã được phát hành rộng rãi hoặc phổ biến khác ra công cộng; (2) thông tin nhận được hợp pháp từ một bên thứ ba không có nghĩa vụ bảo mật; (3) thông tin biết được một cách hợp pháp trước khi được bên kia tiết lộ; hay (4) bên nhận thông tin phát triển thông tin một cách độc lập. 
+Mỗi bên cam kết bảo mật Thông Tin Bảo Mật của bên kia giống như bảo mật Thông Tin Bảo Mật của chính mình; và khi có yêu cầu của bên kia thì khi Hợp Đồng chấm dứt hay hết hiệu lực phải hủy hoặc hoàn trả lại tất cả Thông Tin Bảo Mật. Tuy nhiên các Bên nhất trí rằng, trong mọi trường hợp, Bên nhận thông tin có thể giữ lại: (i) bản sao của các Thông Tin Bảo Mật theo quy định của pháp luật hoặc theo yêu cầu Tòa án hoặc các cơ quan nhà nước có thẩm quyền, hoặc theo yêu cầu về kiểm soát nội bộ của bên nhận thông tin; và (ii) các tập tin vi tính chứa đựng Thông Tin Bảo Mật được tạo ra theo các quy trình lưu trữ và sao lưu tự động.
+Các nghĩa vụ và cam kết liên quan đến tính bí mật và không tiết lộ quy định tại Điều này sẽ tiếp tục có hiệu lực 1 (một) năm sau khi chấm dứt Hợp Đồng.
+BẤT KHẢ KHÁNG
+“Bất khả kháng” có nghĩa là các sự kiện xảy ra một cách khách quan không thể lường trước được và không thể khắc phục được mặc dù đã khắc phục mọi biện pháp cần thiết nhưng một trong các Bên không thể thực hiện nghĩa vụ của mình theo Hợp Đồng này, bao gồm nhưng không giới hạn, bạo loạn, chiến tranh, tình trạng khẩn cấp quốc gia, địch họa, tình trạng rối loạn công cộng, tẩy chay, trừng phạt, cấm vận, tắc nghẽn hay gián đoạn giao thông hoặc các công trình công cộng khác, bệnh dịch, hỏa hoạn, lụt lội, động đất, bão, sóng thần hay các thiên tai khác;
+Bất kể hoàn cảnh nào được quy định khác đi trong Hợp Đồng này, trì hoãn hoặc không thực hiện nhiệm vụ của bất kỳ Bên nào sẽ không được xem là vi phạm Hợp Đồng này nếu việc trì hoãn hoặc không thực hiện đó trực tiếp hoặc gián tiếp do sự kiện bất khả kháng gây ra luôn luôn với điều kiện là Bên gặp sự cố phải thông báo bằng văn bản cho Bên khác về sự kiện đó trong vòng 07 (bảy) ngày sau khi sự kiện này xảy ra.
+XỬ LÝ VI PHẠM HỢP ĐỒNG
+Ngoại trừ trường hợp bất khả kháng và không ảnh hưởng đến nghĩa vụ bồi thường thiệt hại, nếu một trong các Bên vi phạm nghĩa vụ nào trong Hợp Đồng thì phải chịu mức phạt sau đây:
+Trong trường hợp Bên B thực hiện hợp đồng không đúng theo thời gian đã thỏa thuận, ngoại trừ việc chậm trễ do trường hợp bất khả kháng, Bên B sẽ chịu phạt vi phạm với mức phạt 0.1%/ngày tính trên tổng giá trị hợp đồng trễ hạn tính từ ngày đến hạn giao hàng cho đến ngày thực tế giao hàng. Tổng các mức phạt không vượt quá 8% giá trị phần nghĩa vụ Hợp Đồng bị vi phạm. 
+Nếu Bên A thanh toán chậm cho Bên B thì Bên A sẽ phải chịu phạt 0,1%/ngày tính trên tổng trị thanh toán chậm cho mỗi ngày chậm trả. Tổng số tiền phạt không vượt quá 8% giá trị thanh toán chậm. Nếu Bên A chậm thanh toán quá 45 ngày kể từ ngày hết hạn thanh toán, Bên B có quyền đơn Phương chấm dứt Hợp Đồng và thu hồi Phần Mềm. Theo đó, Bên A không được hoàn lại khoản tiền đã thanh toán và chịu phạt 8% giá trị Hợp Đồng đồng thời bồi thường toàn bộ thiệt hại phát sinh cho Bên B.
+Trường hợp một trong Các Bên đơn phương hủy hoặc chấm dứt Hợp Đồng sau khi ký kết Hợp Đồng thì phải chịu phạt 8% giá trị Hợp Đồng và bồi thường những thiệt hại phát sinh do việc hủy hoặc chấm dứt Hợp Đồng gây ra, bao gồm nhưng không giới hạn chi phí Bên B mua Phần Mềm để thực hiện Hợp Đồng. Ngoài ra, nếu Bên A hủy hoặc chấm dứt Hợp Đồng thì Bên A không được hoàn lại khoản tiền đã thanh toán. Nếu Bên B hủy hoặc chấm dứt Hợp Đồng thì Bên B phải hoàn lại khoản tiền Bên A đã thanh toán sau khi cấn trừ giá trị của các nghĩa vụ đã thực hiện.
+Trường hợp một Bên gây thiệt hại cho bên kia thì sẽ phải bồi thường toàn bộ thiệt hại do hành vi vi phạm của mình gây ra bao gồm nhưng không giới hạn bởi chi phí xác định, khắc phục thiệt hại, chi phí thuê luật sư, tư vấn, giám định, tiền phạt vi phạm, tiền bồi thường mà Bên B bị thiệt hại phải thanh toán cho Bên Thứ Ba vì hành động của Bên gây thiệt hại. 
+XỬ LÝ DỮ LIỆU CÁ NHÂN
+Mục đích xử lý 
+Các Bên đồng ý rằng mọi hoạt động thu thập, sử dụng, lưu trữ hoặc xử lý Dữ liệu cá nhân của cán bộ, nhân viên, đại diện hoặc các cá nhân khác của Bên còn lại ("Chủ thể dữ liệu") theo Hợp đồng này chỉ nhằm mục đích duy nhất là thực hiện Hợp đồng, quản lý quan hệ hợp đồng, liên lạc hiệu quả, thực hiện các giao dịch thanh toán và các hoạt động khác cần thiết để hoàn thành nghĩa vụ của mỗi Bên theo Hợp đồng. 
+Trách nhiệm và nghĩa vụ của các Bên 
+Các Bên đảm bảo việc cung cấp dữ liệu cá nhân cho Bên còn lại đã được Chủ thể dữ liệu cho phép, và Chủ thể dữ liệu đã được thông báo về mục đích xử lý bao gồm: (i) thực hiện Hợp đồng, (ii) tuân thủ yêu cầu pháp luật/cơ quan có thẩm quyền, (iii) mục đích quản trị, vận hành, và (iv) cho phép chia sẻ với nhà thầu phụ hoặc bên thứ ba để thực hiện một phần hoặc toàn bộ nghĩa vụ của Hợp đồng. 
+Mỗi Bên phải áp dụng các biện pháp kỹ thuật và tổ chức phù hợp để bảo vệ Dữ liệu cá nhân và đảm bảo các quyền của Chủ thể dữ liệu. 
+Khi phát hiện sự cố vi phạm dữ liệu (rò rỉ, mất mát, truy cập trái phép...), Bên phát hiện phải thông báo ngay cho Bên kia và phối hợp xử lý, khắc phục theo quy định pháp luật. 
+Thời gian lưu trữ Dữ liệu cá nhân 
+Trừ trường hợp pháp luật có quy định khác, dữ liệu cá nhân được lưu trữ chỉ trong thời gian cần thiết để thực hiện mục đích quy định tại Khoản 1 và được xóa hoặc hủy an toàn khi mục đích xử lý đã hoàn thành hoặc Hợp đồng chấm dứt và không còn nghĩa vụ pháp lý phải lưu giữ.
+BẢN QUYỀN
+Quyền sở hữu trí tuệ, bao gồm nhưng không giới hạn quyền tác giả, quyền nhân thân, quyền đối với thiết kế, bí quyết kỹ thuật, thông tin bí mật, nhãn hiệu thương mại, nhãn hiệu dịch vụ và các sở hữu công nghiệp khác, dù đã được đăng ký hay chưa, gắn liền với phần mềm được cấp cho Bên A theo quy định tại Hợp Đồng này, tại mọi thời điểm, đều thuộc quyền sở hữu của Bên B hoặc của chủ sở hữu cấp quyền cho Bên B tùy từng trường hợp, và Bên A chỉ được sử dụng phần mềm này theo đúng phạm vi và nội dung quy định tại Hợp Đồng này.
+Nếu Bên A nhận biết được về bất kỳ vi phạm nào về sở hữu trí tuệ hoặc cạnh tranh không lành mạnh đối với Phần Mềm được cấp theo Hợp Đồng này, Bên A phải thông báo cho Bên B và, trong phạm vi khả năng của Bên A, cùng hợp tác với Bên B để chấm dứt hành vi xâm phạm đó.
+Bên A phải bồi thường cho Bên B đối với mọi tổn thất, thiệt hại và chi phí mà Bên B phải gánh chịu hoặc phát sinh cho Bên liên quan đến bất kỳ khiếu kiện nào đối với việc xâm phạm bất kỳ quyền sở hữu trí tuệ nào mà tổ chức có thẩm quyền phán quyết xác định là do lỗi của Bên A.
+Bên B phải thông báo với Bên A ngay lập tức tại bất cứ giai đoạn nào, nếu rõ ràng là, các sản phẩm, dịch vụ có bản quyền được sử dụng trong quá trình thực hiện dịch vụ có thể vi phạm các quyền (bao gồm cả quyền sở hữu trí tuệ) của bất cứ bên nào.
+Bên B phải bồi thường cho Bên A đối với mọi tổn thất, thiệt hại, chi phí và phí tổn mà Bên A phải gánh chịu hoặc phát sinh cho Bên liên quan đến bất kỳ khiếu kiện nào đối với việc vi phạm quyền sở hữu trí tuệ của các hạng mục do Bên B cung cấp trong Hợp Đồng này.
+LUẬT ĐIỀU CHỈNH VÀ GIẢI QUYẾT TRANH CHẤP
+Hợp Đồng này được điều chỉnh bởi và diễn giải theo pháp luật Việt Nam.
+Mọi tranh chấp, bất đồng phát sinh từ và/hoặc liên quan đến Hợp Đồng này sẽ được giải quyết bằng thương lượng, hòa giải giữa Các Bên. Trong trường hợp việc thương lượng không đạt kết quả, tranh chấp hoặc bất đồng đó sẽ được đưa ra Toà án nhân dân có thẩm quyền để giải quyết theo quy định của pháp luật Việt Nam. Quyết định của Tòa án có giá trị ràng buộc các Bên thi hành. Trong thời gian Tòa án chưa đưa ra phán quyết, Các Bên vẫn phải tiếp tục thi hành nghĩa vụ và trách nhiệm của mình theo qui định của Hợp Đồng này. Các chi phí Tòa án do Bên bị Tòa án phán quyết thua chịu.
+CHẤM DỨT HỢP ĐỒNG
+Thời hạn Hợp Đồng
+Hợp Đồng này có hiệu lực kể từ ngày kí và chấm dứt hiệu lực khi Các Bên hoàn tất mọi quyền và nghĩa vụ theo Hợp Đồng này hoặc trong các trường hợp khác theo quy định của Hợp Đồng này và quy định của pháp luật Việt Nam.
+Đơn phương chấm dứt Hợp Đồng
+Hợp Đồng này sẽ bị đơn phương chấm dứt trong các trường hợp sau:
+Bên A không thanh toán Giá trị Hợp Đồng đúng hạn và đầy đủ theo quy định của Hợp Đồng này mà không có lý do chính đáng được Bên B chấp thuận bằng văn bản;
+Bên vi phạm không chấm dứt và khắc phục hành vi vi phạm trong vòng mười lăm (15) ngày hoặc một thời hạn khác do Các Bên thỏa thuận (nếu có) kể từ ngày nhận được thông báo bằng văn bản về việc yêu cầu chấm dứt hành vi vi phạm từ Bên bị vi phạm;  
+Bên A không tuân thủ chính sách, quy định của Hãng liên quan đến việc sử dụng, quản lý Bản quyền Phần mềm dẫn đến Bên B bị phạt và/hoặc bồi thường và/hoặc tạm ngừng Hợp đồng và/hoặc chấm dứt Hợp đồng giữa CMC với Hãng.
+Các Bên có thỏa thuận chấm dứt Hợp Đồng bằng văn bản.
+Hậu quả của việc chấm dứt/hủy Hợp Đồng
+Việc chấm dứt Hợp Đồng không ảnh hưởng quyền và nghĩa vụ của Các Bên phát sinh trước thời điểm chấm dứt Hợp Đồng.
+Trường hợp một Bên đơn phương hủy/chấm dứt Hợp Đồng sau khi Hợp Đồng đã được ký kết và có hiệu lực thì Bên đó phải chịu phạt 8% giá trị Hợp Đồng và bồi thường những thiệt hại phát sinh do việc hủy/chấm dứt Hợp Đồng gây ra bao gồm nhưng không giới hạn chi phí Bên B mua Phần Mềm để thực hiện Hợp Đồng. Ngoài ra, nếu Bên A hủy/chấm dứt hợp đồng thì không được hoàn lại khoản tiền đã thanh toán; nếu Bên B huỷ/ chấm dứt hợp đồng thì Bên B phải hoàn lại khoản tiền Bên A đã thanh toán sau khi cấn trừ giá trị của các nghĩa vụ đã thực hiện.
+CÁC ĐIỀU KHOẢN KHÁC
+Các Bên cam kết thi hành đúng và đầy đủ các điều khoản quy định trong Hợp Đồng.  
+Hợp Đồng có hiệu lực kể từ ngày ký và được xem như được thanh lý khi Các Bên hoàn thành đầy đủ tất cả các nghĩa vụ theo quy định của Hợp Đồng này. 
+Mọi sửa đổi và/hoặc bổ sung cho Hợp Đồng này chỉ có hiệu lực khi được lập thành văn bản và được Các Bên xác nhận hợp lệ. Những sửa đổi, bổ sung này sẽ là phần không thể tách rời của Hợp Đồng này. 
+Trong trường hợp bất kỳ điều khoản nào của Hợp Đồng này bị vô hiệu hoặc không thể thi hành, hiệu lực và việc thi hành các điều khoản khác của Hợp Đồng này vẫn được giữ nguyên và không bị ảnh hưởng. Các tiêu đề của mỗi mục trong Hợp Đồng này chỉ để dễ tham khảo và không ảnh hưởng đối với việc giải thích hoặc cấu trúc của hợp đồng.
+Hợp Đồng này được lập thành 04 (bốn) bản, mỗi Bên giữ 02 (hai) bản đều có giá trị pháp lý như nhau.
+ĐỂ LÀM BẰNG CHỨNG, đại diện hợp pháp của Các Bên đã cùng nhau ký kết Hợp Đồng này vào ngày nêu tại trang đầu tiên của Hợp Đồng.
+ĐẠI DIỆN VÀ THAY MẶT CHO BÊN A
+ĐẠI DIỆN VÀ THAY MẶT CHO BÊN B
+Ký bởi: _____________________________
+Họ tên: TRẦN THỊ THI
+Chức danh: Giám đốc
+Ký bởi: _____________________________
+Họ tên: Bà NGUYỄN THỊ NGỌC QUYÊN
+Chức danh: Phó Giám Đốc Khối SME – Khu vực Hồ Chí Minh
+PHỤ LỤC 1
+(Hợp Đồng số:…………………..)
+STT
+PN
+Mô tả
+ĐVT
+SL
+Đơn giá chưa VAT (VND)
+ Thành tiền chưa VAT (VND) 
+1
+ FC-10-0080F-950-02-12
+FGT80FTK24023659Exp Date:15/06/2026Mã sản phẩm: FC-10-0080F-950-02-12Mô tả: Gia hạn bản quyền phần mềm bảo vệ hợp nhất cho thiết bị tường lửa FortiGate 80F thời hạn 12 tháng hiệu FortinetUnified Threat Protection (UTP) (IPS, Advanced Malware Protection, Application Control, URL, DNS & Video Filtering, Antispam Service, and FortiCare Premium)
+license
+1
+     22,842,000 
+   22,842,000 
+Tổng cộng chưa VAT: 
+   22,842,000 
+VAT: 
+ KCT 
+Tổng thành tiền bao gồm VAT: 
+   22,842,000 

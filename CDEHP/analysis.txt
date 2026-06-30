@@ -1,0 +1,35 @@
+--- FOLDERS ---
+   CẤU TRÚC CDE — PROJECT HP                                                                                                                                                                                                                 
+            L1 — Root Folder L2 — Subfolder L3 — Sub-subfolder L4 — Sub-subfolder L5 — Sub-subfolder L6 — Sub-subfolder L7— Sub-subfolder                                                                                               Mô tả
+0           00_Project_Admin            NaN                NaN                NaN                NaN                NaN               NaN                                                                              Thư mục quản trị dự án
+1                        NaN         01_EIR                NaN                NaN                NaN                NaN               NaN          Lưu trữ các Yêu cầu trao đổi thông tin từ Chủ đầu tư (Employer's Information Requirements)
+2                        NaN         02_BEP                NaN                NaN                NaN                NaN               NaN                                                          Kế hoạch thực thi BIM (BIM Execution Plan)
+3                        NaN            NaN    01_Pre-Contract                NaN                NaN                NaN               NaN                                                                       BEP đề xuất gửi CĐT thẩm định
+4                        NaN            NaN   02_Post-Contract                NaN                NaN                NaN               NaN                                                         BEP chính thức sau ký HĐ · áp dụng thực thi
+5                        NaN   03_MIDP_TIDP                NaN                NaN                NaN                NaN               NaN  Kế hoạch thông tin tổng thể và chi tiết theo từng nhiệm vụ (Master/Task Information Delivery Plan)
+6                        NaN            NaN            01_MIDP                NaN                NaN                NaN               NaN                                                             Kế hoạch chuyển giao thông tin tổng thể
+7                        NaN            NaN            02_TIDP                NaN                NaN                NaN               NaN                                                             Kế hoạch chuyển giao thông tin chi tiết
+8                        NaN            NaN                NaN         01_AA-TIDP                NaN                NaN               NaN                                                   Kế hoạch chuyển giao thông tin chi tiết Kiến Trúc
+9                        NaN            NaN                NaN         02_AD-TIDP                NaN                NaN               NaN                                                    Kế hoạch chuyển giao thông tin chi tiết Nội thất
+10                       NaN            NaN                NaN         03_ES-TIDP                NaN                NaN               NaN                                                     Kế hoạch chuyển giao thông tin chi tiết Kết cấu
+11                       NaN            NaN                NaN         04_EC-TIPD                NaN                NaN               NaN                                 Kế hoạch chuyển giao thông tin chi tiết hệ thống Thông tin liên lạc
+12                       NaN            NaN                NaN         05_EE-TIDP                NaN                NaN               NaN                                               Kế hoạch chuyển giao thông tin chi tiết hệ thống Điện
+13                       NaN            NaN                NaN         06_EF-TIDP                NaN                NaN               NaN                                               Kế hoạch chuyển giao thông tin chi tiết hệ thống PCCC
+14                       NaN            NaN                NaN         07_EP-TIDP                NaN                NaN               NaN                                     Kế hoạch chuyển giao thông tin chi tiết hệ thống Cấp thoát nước
+15                       NaN            NaN                NaN         08_EM-TIDP                NaN                NaN               NaN                                               Kế hoạch chuyển giao thông tin chi tiết hệ thống HVAC
+16                       NaN            NaN                NaN         09_CD-TIDP                NaN                NaN               NaN                                            Kế hoạch chuyển giao thông tin chi tiết Hạ tầng kỹ thuật
+17                       NaN            NaN                NaN        10_LDS-TIDP                NaN                NaN               NaN                                                   Kế hoạch chuyển giao thông tin chi tiết Cảnh quan
+18                       NaN            NaN                NaN         11_QS-TIDP                NaN                NaN               NaN                                                     Kế hoạch chuyển giao thông tin chi tiết Dự toán
+19                       NaN            NaN                NaN         12_GS-TIDP                NaN                NaN               NaN                                           Kế hoạch chuyển giao thông tin chi tiết Địa chất /san nền
+
+--- USERS & GROUPS ---
+    STT         Tên Group  Bộ Môn Tên User Họ và tên
+0   1.0      HP-BIMManager    NaN      NaN       NaN
+3   2.0  HP-BIMCoordinator    NaN      NaN       NaN
+7   3.0       HP-BIMLeader    NaN      NaN       NaN
+19  4.0      HP-BIMModeler    NaN      NaN       NaN
+41  1.0         HP-BIM-ARC    NaN      NaN       NaN
+44  2.0         HP-BIM-STR    NaN      NaN       NaN
+47  3.0         HP-BIM-MEP    NaN      NaN       NaN
+50  4.0          HP-BIM-QS    NaN      NaN       NaN
+53  5.0      HP-BIM-ARC-QH    NaN      NaN       NaN

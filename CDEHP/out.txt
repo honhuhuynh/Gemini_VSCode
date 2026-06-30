@@ -1,0 +1,29 @@
+CẤU TRÚC CDE — PROJECT HP        STT                                       1.0
+                                 L1 — Root Folder             00_Project_Admin
+                                 L2 — Subfolder                            NaN
+                                 L3 — Sub-subfolder                        NaN
+                                 L4 — Sub-subfolder                        NaN
+                                 L5 — Sub-subfolder                        NaN
+                                 L6 — Sub-subfolder                        NaN
+                                 L7— Sub-subfolder                         NaN
+                                 Mô tả                  Thư mục quản trị dự án
+HP-BIMManager                    Unnamed: 9_level_1                         ⚙️
+HP-BIMCoordinator                Unnamed: 10_level_1                         📖
+HP-BIMLeader                                                                 📖
+                                 STR                                         📖
+                                 MEP                                         📖
+                                 QS                                          📖
+HP-BIMModeler                    ARC                                         📖
+                                 STR                                         📖
+                                 MEP                                         📖
+                                 QS                                          📖
+HP-BIM-ARC-QH                    ARC                                         📖
+                                 ARC.1                                     NaN
+                                 ARC.2                                      ⚙️
+                                 ARC.3                                     NaN
+NHÓM GROUP TRONG MÁY CHỦ SERVER  STT                                       1.0
+                                 Tên Group                       HP-BIMManager
+                                 Bộ Môn                                    NaN
+                                 Tên User                                  NaN
+                                 Họ và tên                                 NaN
+Name: 0, dtype: object
